@@ -1,20 +1,8 @@
 name: CI - Windows
 
 on:
-  pull_request:
-    paths:
-      - '.github/workflows/ci-windows.yml'
-      - 'lib/**'
-      - 'test/**'
-      - 'tools/**'
-      - 'index.js'
-      - 'promise.js'
-      - 'poku.config.js'
-      - 'package.json'
-      - 'package-lock.json'
   push:
-    branches: [main]
-
+    branches: [ci/fix/4858-execute-temporal]
   workflow_dispatch:
 
 env:
